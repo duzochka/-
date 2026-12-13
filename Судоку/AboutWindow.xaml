@@ -1,0 +1,31 @@
+﻿<Window x:Class="Судоку.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Судоку"
+        mc:Ignorable="d"
+        Title="AboutWindow" Height="400" Width="400"
+        Icon="pastime_6213804.ico">
+    <Grid>
+        <UniformGrid x:Name="BackgroundGrid" Rows="9" Columns="9" Opacity="0.1" IsHitTestVisible="False" Margin="10"/>
+        <StackPanel x:Name="ContentPanel" VerticalAlignment="Center" HorizontalAlignment="Center" Height="406" Width="394">
+            <TextBlock Text="Судоку" FontSize="32" FontWeight="Bold" 
+                           Foreground="{DynamicResource MaterialDesignPrimary}" 
+                           HorizontalAlignment="Center" Margin="0,30,0,20"/>
+            <TextBlock Text="Версия 1.0.0" FontSize="18" 
+                           Foreground="{DynamicResource MaterialDesignBodyLight}" 
+                           HorizontalAlignment="Center" Margin="0,0,0,30"/>
+            <TextBlock Text="Разработчик: Евдокимов Андриан Николаевич, студент группы Ип1-24" FontSize="18" 
+                           TextWrapping="Wrap"
+                           Foreground="{DynamicResource MaterialDesignBodyLight}" 
+                           TextAlignment="Center" Margin="0,0,0,30" Width="333"/>
+            <TextBlock Text="Разработано на C# и WPF с использованием Material Design" FontSize="18" 
+                           TextWrapping="Wrap"
+                           Foreground="{DynamicResource MaterialDesignBodyLight}" 
+                           TextAlignment="Center" Margin="0,0,0,30" Width="338"/>
+            <Button Content="Закрыть" Click="Close_Click" Width="120" Height="50" 
+                           Style="{StaticResource RoundedErrorButton}"/>
+        </StackPanel>
+    </Grid>
+</Window>

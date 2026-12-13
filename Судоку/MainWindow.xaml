@@ -1,0 +1,40 @@
+﻿<Window x:Class="Судоку.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Судоку" xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="600"
+        Icon="pastime_6213804.ico">
+    <Grid>
+        <UniformGrid x:Name="BackgroundGrid" Rows="9" Columns="9" 
+                     Opacity="0" IsHitTestVisible="False" 
+                     Margin="30"/>
+
+        <StackPanel x:Name="MenuPanel" VerticalAlignment="Center" HorizontalAlignment="Center" Width="432" Height="503">
+            <TextBlock Text="Судоку" FontSize="36" FontWeight="Bold" 
+                       Foreground="{DynamicResource MaterialDesignPrimary}" 
+                       HorizontalAlignment="Center" Margin="0,50,0,5"/>
+
+            <TextBlock Text="Напрягай извилины с удовольствием" FontSize="14" 
+                       Foreground="{DynamicResource MaterialDesignBodyLight}" 
+                       HorizontalAlignment="Center" Margin="0,0,0,50"/>
+
+            <Button Click="Start_Click" Content="Начать игру" Height="50" Margin="-200,0,0,020" Width="175"
+                    Style="{StaticResource RoundedPrimaryButton}"/>
+
+            <Button Click="Tutorial_Click" Content="Обучение" Height="50" Margin="200,-70,0,20" Width="175"
+                    Style="{StaticResource RoundedLelButton}"/>
+
+            <Button Click="Settings_Click" Content="Настройки" Height="50" Margin="-200,0,0,20" Width="175"
+                    Style="{StaticResource RoundedLolButton}"/>
+
+            <Button Click="About_Click" Content="Об игре" Height="50" Margin="200,-70,0,50" Width="175"
+                    Style="{StaticResource RoundedOutlinedButton}"/>
+
+            <Button Click="Exit_Click" Content="Выйти" Height="50" Width="175"
+                    Style="{StaticResource RoundedErrorButton}"/>
+        </StackPanel>
+    </Grid>
+</Window>

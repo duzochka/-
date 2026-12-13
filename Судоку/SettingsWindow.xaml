@@ -1,0 +1,42 @@
+﻿<Window x:Class="Судоку.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Судоку"
+        mc:Ignorable="d"
+        Title="SettingsWindow" Height="600" Width="600"
+        Icon="pastime_6213804.ico">
+    <Grid>
+        <UniformGrid x:Name="BackgroundGrid" Rows="9" Columns="9" Opacity="0.1" IsHitTestVisible="False" Margin="10"/>
+        <StackPanel x:Name="ContentPanel" VerticalAlignment="Center" Margin="30,0,30,0" Height="513">
+            <TextBlock Text="Настройки" FontSize="24" FontWeight="Bold" Margin="0,0,0,5" HorizontalAlignment="Center"/>
+            <TextBlock Text="Позволят изменить игровой процесс" FontSize="14" 
+                      Foreground="{DynamicResource MaterialDesignBodyLight}" 
+                      HorizontalAlignment="Center" Margin="0,0,0,50"/>
+            <CheckBox x:Name="TimerCheck" Content="Включить таймер" 
+                      FontSize="16" Margin="0,0,0,0"
+                      Checked="TimerCheck_Changed" Unchecked="TimerCheck_Changed"/>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                <TextBlock Text="Время (мин):" VerticalAlignment="Center" Margin="0,0,10,0" FontSize="14"/>
+                <TextBox x:Name="TimeTextBox" Width="80" VerticalContentAlignment="Center" 
+                         Text="5" Style="{StaticResource MaterialDesignTextBox}"/>
+            </StackPanel>
+            <CheckBox x:Name="ErrorsCheck" Content="Включить подсчет ошибок" 
+                      FontSize="16" Margin="0,0,0,0"
+                      Checked="ErrorsCheck_Changed" Unchecked="ErrorsCheck_Changed"/>
+            <StackPanel  Orientation="Horizontal" Margin="0,0,0,10">
+                <TextBlock Text="Макс. ошибок:" VerticalAlignment="Center" Margin="0,0,10,0" FontSize="14"/>
+                <TextBox x:Name="ErrorsTextBox" Width="80" VerticalContentAlignment="Center" 
+                         Text="3" Style="{StaticResource MaterialDesignTextBox}"/>
+            </StackPanel>
+            <CheckBox x:Name="ADHDCheck" Content="СДВГ-фильтр" 
+                         FontSize="16" Margin="0,0,0,10"/>
+            <CheckBox x:Name="HighlightCheck" Content="Подсвечивать одинаковые цифры" 
+                         FontSize="16" Margin="0,0,0,50"/>
+            <Button Content="Сохранить" Click="Save_Click" Height="50" Width="250"
+                    Style="{StaticResource RoundedPrimaryButton}"/>
+            
+        </StackPanel>
+    </Grid>
+</Window>

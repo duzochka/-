@@ -1,0 +1,37 @@
+﻿<Window x:Class="Судоку.TutorialWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Судоку"
+        mc:Ignorable="d"
+        Title="TutorialWindow" Height="600" Width="600"
+        Icon="pastime_6213804.ico">
+    <Grid Margin="20">
+        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <UniformGrid x:Name="BackgroundGrid" Rows="9" Columns="9" Opacity="0.1" IsHitTestVisible="False" Margin="10"/>
+        <StackPanel x:Name="ContentPanel" VerticalAlignment="Top" HorizontalAlignment="Center">
+            <TextBlock x:Name="SlideTitle" Text="Добро пожаловать!" 
+                           FontSize="32" FontWeight="Bold" 
+                           Foreground="{DynamicResource MaterialDesignPrimary}"
+                           HorizontalAlignment="Center" Margin="0,10,0,50"/>
+            <TextBlock x:Name="SlideText" 
+                           Text="Судоку — это головоломка с числами. Ваша цель — заполнить сетку 9×9 цифрами так, чтобы в каждой строке, каждом столбце и каждом квадрате 3×3 были все цифры от 1 до 9 без повторений." 
+                           FontSize="20" TextWrapping="Wrap" TextAlignment="Center" LineHeight="22"
+                           Foreground="{DynamicResource MaterialDesignBodyLight}" Width="511"/>
+        </StackPanel>
+        
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+            <Button x:Name="PrevButton" Content="← Назад" Click="Prev_Click" 
+                    Style="{StaticResource RoundedErrorButton}" Margin="0,0,10,0" Width="100" Height="50"/>
+
+            <Button x:Name="NextButton" Content="Далее →" Click="Next_Click" 
+                    Style="{StaticResource RoundedPrimaryButton}" Width="100" Height="50"/>
+        </StackPanel>
+    </Grid>
+</Window>

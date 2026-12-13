@@ -1,0 +1,48 @@
+﻿<Window x:Class="Судоку.ModeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Судоку"
+        mc:Ignorable="d"
+        Title="ModeWindow" Height="400" Width="400"
+        Icon="pastime_6213804.ico">
+    <Grid>
+        <UniformGrid x:Name="BackgroundGrid" Rows="9" Columns="9" Opacity="0.1" IsHitTestVisible="False" Margin="20"/>
+        <StackPanel x:Name="ModePanel" VerticalAlignment="Center" HorizontalAlignment="Center" Height="362" Width="708">
+            <TextBlock Text="Выберите режим" FontSize="24" FontWeight="Bold" 
+                       HorizontalAlignment="Center" Margin="0,20,0,50"/>
+
+            <Button Click="SelectClassic_Click" Margin="0,0,0,15" Width="270" Height="60"
+                    Style="{StaticResource RoundedLelButton}">
+                <StackPanel>
+                    <TextBlock Text="Классическое судоку" FontSize="16" FontWeight="SemiBold" 
+                               Foreground="{DynamicResource MaterialDesignPrimary}" HorizontalAlignment="Center"/>
+                    <TextBlock Text="Самое обычное судоку" FontSize="12" 
+                               Foreground="{DynamicResource MaterialDesignBodyLight}" HorizontalAlignment="Center"/>
+                </StackPanel>
+            </Button>
+
+            <Button Click="SelectDiagonal_Click" Width="270" Height="60"
+                    Style="{StaticResource RoundedOutlinedButton}">
+                <StackPanel>
+                    <TextBlock Text="Судоку X" FontSize="16" FontWeight="SemiBold" 
+                               Foreground="{DynamicResource MaterialDesignSecondary}" HorizontalAlignment="Center"/>
+                    <TextBlock Text="Диагонали тоже не должны совпадать" FontSize="12" 
+                               Foreground="{DynamicResource MaterialDesignBodyLight}" HorizontalAlignment="Center"/>
+                </StackPanel>
+            </Button>
+        </StackPanel>
+
+        <StackPanel x:Name="DifficultyPanel" Visibility="Collapsed" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock x:Name="ModeTitle" Text="Режим" FontSize="22" FontWeight="Bold" 
+                       HorizontalAlignment="Center" Margin="0,-70,0,20"/>
+            <Button Click="StartEasy_Click" Content="Лёгкий" Height="50" Margin="0,0,0,20" Width="200" 
+                    Style="{StaticResource RoundedEasyButton}"/>
+            <Button Click="StartMedium_Click" Content="Средний" Height="50" Margin="0,0,0,20" Width="200" 
+                    Style="{StaticResource RoundedMediumButton}"/>
+            <Button Click="StartHard_Click" Content="Сложный" Height="50" Width="200" 
+                    Style="{StaticResource RoundedHardButton}"/>
+        </StackPanel>
+    </Grid>
+</Window>
