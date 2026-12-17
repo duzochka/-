@@ -71,7 +71,7 @@ public partial class GameWindow : Window
             52 => "Сложный",
             _ => "Судоку"
         };
-        DifficultyLabel.Text = isDiagonal ? $"Диагональное ({levelName})" : $"Классическое ({levelName})";
+        DifficultyLabel.Text = isDiagonal ? $"Судоку X ({levelName})" : $"Классическое ({levelName})";
 
         StartNewGame();
     }

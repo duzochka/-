@@ -30,7 +30,7 @@
                 <TextBox x:Name="ErrorsTextBox" Width="80" VerticalContentAlignment="Center" 
                          Text="3" Style="{StaticResource MaterialDesignTextBox}"/>
             </StackPanel>
-            <CheckBox x:Name="ADHDCheck" Content="СДВГ-фильтр" 
+            <CheckBox x:Name="ADHDCheck" Content="Режим динамического фона" 
                          FontSize="16" Margin="0,0,0,10"/>
             <CheckBox x:Name="HighlightCheck" Content="Подсвечивать одинаковые цифры" 
                          FontSize="16" Margin="0,0,0,50"/>
